@@ -6,6 +6,6 @@ The MIT-licensed make.fun two-phase baseline is preserved with its NOTICE and LI
 
 Run `node main.ts` with `/input/<id>/cube.txt` and `/output/`, or set MAKEFUN_INPUT_DIR and MAKEFUN_OUTPUT_DIR to local test directories.
 
-Official practice set: all 10 solved, score 654622 versus baseline 564967. Two independently computed solutions matched for each instance. This is local practice evidence, not an official grade or a guarantee on the sealed final set. Full container limits remain to be tested on the official grader.
+Official practice set: all 10 solved, score 654622 versus baseline 564967. Two independently computed solutions matched for each instance. This is local practice evidence, not an official grade or a guarantee on the sealed final set. Local Docker runs on Node v22.23.2 passed twice with 1 CPU, 512 MB, 64-process limit, no network and a read-only root. Complete-set runtime was 10.560 and 9.961 seconds, and all 10 output files were byte-identical. The official server grader has not run.
 
 Public repository creation must wait until the competition opens on 2026-11-29 12:00 UTC. Account and entry signatures require the owner; this project does not contain wallet material.
